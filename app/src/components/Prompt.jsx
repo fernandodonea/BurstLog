@@ -1,11 +1,11 @@
 
 
 //promptul afisat pentru task
-export function PromptDisplay({prompt}) {
+export default function PromptDisplay({text}) {
 
     return (
-        <section>
-            <p>{prompt.text}</p>
+        <section className="">
+            <p>{text}</p>
         </section>
     );
 }
