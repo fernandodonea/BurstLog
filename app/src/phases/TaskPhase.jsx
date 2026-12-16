@@ -1,6 +1,6 @@
 import { useState } from "react";
-import PromptDisplay from "../components/Prompt";
 import WritingPhase from "./WritingPhase";
+import ReadingText from "../components/ReadingText";
 
 
 /// Un task alterneaza intre partea de reading si cea de writing
@@ -19,28 +19,35 @@ export default function TaskPhase({task, isLast, nextTask}) {
 
     return (
         <div className="task">
-            <PromptDisplay text={task.text}></PromptDisplay>
+
+            <ReadingText text={task.text}/>
+
+            <div className="writing-region">
+
+                
+                {step==="reading" && (
+                    <div className="actions">
+                        <button type="button" className="primary" onClick={()=> setStep("writing")}>
+                            Done Reading
+                        </button>
+                    </div>
+
+                )}
 
 
-            {step==="reading" && (
-                <button type="button" onClick={()=> setStep("writing")}>
-                    Done Reading
-                </button>
-
-            )}
-
-
-            {step==="writing" && (
-                <>
-                    <WritingPhase></WritingPhase>
-                    <button type="button" onClick={nextTask}>
-                        {buttonLabel}
-                    </button>
-                </>
-            )}
+                {step==="writing" && (
+                    <>
+                        <WritingPhase></WritingPhase>
+                        <div className="actions">
+                            <button type="button" onClick={nextTask}>
+                                {buttonLabel}
+                            </button>
+                        </div>
+                    </>
+                )}
 
 
-
+            </div>
 
 
 
