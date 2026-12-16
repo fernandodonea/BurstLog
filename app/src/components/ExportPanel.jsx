@@ -1,5 +1,4 @@
 
-import { useEffect, useRef } from "react";
 
 
 export default function ExportPanel({downloadcsvRef, downloadidfxRef, downloadtextRef}) {

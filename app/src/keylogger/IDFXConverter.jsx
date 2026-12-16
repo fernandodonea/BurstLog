@@ -368,7 +368,7 @@ export function IDFXConverter(keylog) {
         const nums = parseMoveNumbers(activity);
         if (!nums || nums.length < 4) continue;
 
-        const [startFrom, endFrom, startTo, endTo] = nums;
+        const [startFrom, , , endTo] = nums;
 
         // First: click batch
         addEvent("mouse", "winlog", {

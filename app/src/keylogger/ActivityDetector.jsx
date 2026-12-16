@@ -282,7 +282,7 @@ export function ActivityDetector(
     const end = endPrev;
     const index = cursorPrev;
     const textinfo = prevText;
-    let deleted = "";
+    let deleted;
 
     const outLastOutput = safeString(getNthFromEnd(keylog.Output, 2, ""));
 
