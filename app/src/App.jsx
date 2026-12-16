@@ -1,9 +1,14 @@
 import { useState } from 'react'
 import {useFlexKeyLogger} from './keylogger/FlexKeyLogger'
-import './App.css'
 
 //FlexKeyLogger attaches event listeners via React refs:
 import { useRef } from "react";
+
+import WritingEditor from './components/WritingEditor';
+import ExportPanel from './components/ExportPanel';
+import './App.css'
+
+
 
 function App() {
 
@@ -26,27 +31,18 @@ function App() {
 
   return (
     <main>
-      <h1>Keylogger test</h1>
-      <textarea
-        ref={textAreaRef}
-        spellCheck="false"
-        placeholder="Enter your text here"
+      <h1>Welcome to BurstLog</h1>
+
+      <WritingEditor 
+        editorRef={textAreaRef}
+        submitButtonRef={submitButtonRef}
       />
 
-      <div>
-        <button ref={submitButtonRef} type="button">
-          Done
-        </button>
-        <button ref={downloadcsvRef} type="button">
-          Download CSV
-        </button>
-        <button ref={downloadidfxRef} type="button">
-          Download IDFX
-        </button>
-        <button ref={downloadtextRef} type="button">
-          Download Text
-        </button>
-      </div>
+      <ExportPanel
+        downloadcsvRef={downloadcsvRef}
+        downloadidfxRef={downloadidfxRef}
+        downloadtextRef={downloadtextRef}
+      />
 
     </main>
 
