@@ -207,5 +207,7 @@ export function useFlexKeyLogger({
       if (idfxBtn) idfxBtn.removeEventListener("click", handleDownloadIDFX);
       if (textBtn) textBtn.removeEventListener("click", handleDownloadTEXT);
     };
-  }, []); // run once only
+  },  [textAreaRef, submitButtonRef, downloadcsvRef, downloadidfxRef, downloadtextRef]);  //BurstLog: linter fix
+  // run once only
+
 }
