@@ -1,18 +1,18 @@
 
-
+import "./ExportPanel.css"
 
 export default function ExportPanel({downloadcsvRef, downloadidfxRef, downloadtextRef}) {
     return (
-        <section className="ExportPanel">
+        <section className="export-panel">
 
             <button ref={downloadcsvRef} type="button">
-                    Donwload CSV
+                    Download CSV
             </button>
             <button ref={downloadidfxRef} type="button">
-                    Donwload IDFX
+                    Download IDFX
             </button>
             <button ref={downloadtextRef} type="button">
-                    Donwload text
+                    Download text
             </button>
 
         </section>

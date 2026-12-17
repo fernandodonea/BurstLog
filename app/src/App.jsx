@@ -35,16 +35,18 @@ function App() {
 
 
   return (
-    <main>
+    <main className="app">
       
 
       {phase==="initial" && (
-        <>
+        <div className='intro'>
           <h1>Welcome to BurstLog</h1>
-          <button type='button' onClick={()=> setPhase("task")}>
+          <p>Introduciton</p>
+          <p>In acest studiu veti citi cateva fragmente din opere vechi ale unor autori de literatura romana, apoi veti continua fiecare fragment cu cateva cuvinte</p>
+          <button type='button' className='primary' onClick={()=> setPhase("task")}>
             Start
           </button>
-        </>
+        </div>
         
 
       )}
@@ -61,7 +63,10 @@ function App() {
       )}
 
       {phase==="done" && (
-        <p>Multumim de participare :*</p>
+        <div className='done' >
+          <p>Multumim de participare :*</p>
+        </div>
+        
       )}
       
 

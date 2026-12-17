@@ -1,6 +1,7 @@
 import { useState } from "react";
 import WritingPhase from "./WritingPhase";
 import ReadingText from "../components/ReadingText";
+import "./TaskPhase.css"
 
 
 /// Un task alterneaza intre partea de reading si cea de writing

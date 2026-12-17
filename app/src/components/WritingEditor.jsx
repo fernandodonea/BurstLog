@@ -1,17 +1,16 @@
-
+import "./WritingEditor.css"
 
 export default function WritingEditor({editorRef, submitButtonRef}) {
     return (
-        <section className="editor-section">
+        <section className="writing-editor">
             <textarea
-                id="editor-box"
                 ref={editorRef}
                 spellCheck="false"
-                placeholder="Continua paragraful cu un enunt"
+                placeholder="Continua paragraful cu cateva enunturi"
             />
 
-            <div>
-                <button ref={submitButtonRef} type="button">
+            <div className="actions">
+                <button ref={submitButtonRef} type="button" className="primary">
                     Done
                 </button>
 

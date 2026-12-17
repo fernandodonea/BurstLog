@@ -1,0 +1,14 @@
+
+
+.export-panel {
+   display: flex;
+   gap: 8px;
+}
+
+
+.export-panel button {
+   font-size: 13px;
+   padding: 4px 10px;
+   color: var(--muted);
+   background: transparent;
+}

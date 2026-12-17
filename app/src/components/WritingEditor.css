@@ -1,0 +1,25 @@
+/*chenarul de scris*/
+.writing-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.writing-editor textarea {
+  width: 100%;
+  height: var(--editor-height);
+  padding: 14px 16px;
+  font: inherit;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  resize: none;
+  outline: none;
+}
+
+.writing-editor textarea:focus {
+  border-color: var(--accent);
+}

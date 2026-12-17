@@ -1,0 +1,15 @@
+
+/*chenarul cu fragmentul literar*/
+.reading-text {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    background: #fff;
+}
+
+.reading-text p {
+  font-family: var(--serif);
+  font-size: var(--reading-font-size);
+  line-height: 1.9;
+  hyphens: auto;
+}
