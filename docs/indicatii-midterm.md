@@ -9,4 +9,5 @@ Acesta trebuie să conțină
 - minim 4 modele pentru comparație
 - minim 2 metode de evaluare și comparație a modelelor
 - trebuie să aveți: raport scris, cod care rulează, date, rezultate
+
 Vă rugăm nu poluați folosind LLMs, mai bine scrieți greșit și uman. 

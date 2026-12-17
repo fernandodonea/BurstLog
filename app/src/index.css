@@ -1,0 +1,77 @@
+:root {
+  --text: #1f1f1f;
+  --muted: #6b6b6b;
+  --bg: #fafaf7;          /* warm off-white: easier on the eyes than pure white */
+  --border: #d9d9d4;
+  --accent: #2f4f6f;      /* calm dark blue, only for the main button */
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+
+  --reading-font-size: 22px;
+  --region-gap: 160px;
+  --editor-height: 30vh;
+  --radius: 6px;
+
+  font: 17px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: light;    /* no automatic dark mode */
+  -webkit-font-smoothing: antialiased;
+}
+
+/*reset*/
+*{ box-sizing: border-box; }
+
+body { margin: 0; }
+
+
+/* layout general*/
+#root {
+  max-width: 760px;       /* ~70–80 characters per line: best for reading */
+  margin: 0 auto;
+  padding: 48px 24px;
+  min-height: 100svh;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+p { margin: 0; }
+
+
+
+
+/*butoane*/
+
+button {
+  font: inherit;
+  font-size: 15px;
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  cursor: pointer;
+}
+button:hover { border-color: var(--muted); }
+button:disabled { opacity: 0.4; cursor: default; }
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+
+
+
+/* rand de butoane */
+.actions {
+display: flex;
+justify-content: flex-end;
+gap: 8px;
+}
